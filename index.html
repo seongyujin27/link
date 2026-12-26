@@ -92,6 +92,8 @@ grid-template-areas:"t t t t t t t t t t t t t t t t x x x x x x x x" "t t t t t
 .t .t1{display:none}.t .t2{display:block}.t svg{inset:calc(var(--m)*20) calc(var(--m)*56) calc(var(--m)*18);width:calc(100% - var(--m)*112);height:calc(100% - var(--m)*38)}
 .big{font-size:1.55em}.x b{font-size:calc(var(--m)*50)}.y b{font-size:calc(var(--m)*40)}
 }
+/* 노래: 나올 때만 막대가 움직인다 */
+.z{cursor:pointer}.z:focus-visible{outline:calc(var(--m)*4) solid #fff;outline-offset:calc(var(--m)*-4)}.z:not(.play) .eq i{animation-play-state:paused}#yt{position:fixed;left:0;bottom:0;width:200px;height:200px;opacity:.01;pointer-events:none;z-index:-1}@media(hover:none){#m{cursor:pointer}}
 </style></head><body>
 <main id="m"><div class="top" aria-hidden="true"><div class="st u"></div><div class="st d"></div><i class="nut"></i></div>
 <nav class="g" id="g">
@@ -99,11 +101,11 @@ grid-template-areas:"t t t t t t t t t t t t t t t t x x x x x x x x" "t t t t t
 <a class="l1" href="https://lastsequence.kr" target="_blank" rel="noopener"><small>ROLL</small><div><strong>INFO</strong><u>lastsequence.kr</u></div><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3 2h7v7"/></svg></a>
 <a class="l2" href="http://syndromeloves.me" target="_blank" rel="noopener"><small>SCENE</small><div><strong>TISTORY</strong><u>syndromeloves.me</u></div><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3 2h7v7"/></svg></a>
 <a class="l3" href="https://성유진.kr" target="_blank" rel="noopener"><small>TAKE</small><div><strong><span class="big">200</span> DAYS</strong><u>성유진.kr</u></div><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3 2h7v7"/></svg></a>
-<a class="l4" href="https://mymi.love/s2q2pta8" target="_blank" rel="noopener"><small>SOUND</small><div><strong>GIFT BOX</strong><u>mymi.love/s2q2pta8</u></div><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3 2h7v7"/></svg></a>
+<a class="l4" href="https://mymi.love/s2q2pta8" target="_blank" rel="noopener"><small>PROP</small><div><strong>GIFT BOX</strong><u>mymi.love/s2q2pta8</u></div><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3 2h7v7"/></svg></a>
 <a class="l5" href="https://arch-syndrome.tistory.com/" target="_blank" rel="noopener"><small>NOTE</small><div><strong>ARCH</strong><u>arch-syndrome.tistory.com</u></div><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3 2h7v7"/></svg></a>
 <div class="i x" aria-hidden="true"><small><i class="rec"></i>TIME CODE</small><b id="tc"></b></div>
 <div class="i y"><small>DATE</small><div><b>2026. 05. 31</b><svg class="bc" viewBox="0 0 141.0 10" preserveAspectRatio="none" aria-hidden="true"><path d="M0.0 0h1.0v10h-1.0zM3.4 0h1.0v10h-1.0zM5.4 0h2.4v10h-2.4zM8.8 0h2.4v10h-2.4zM12.2 0h1.0v10h-1.0zM14.2 0h1.0v10h-1.0zM16.2 0h2.4v10h-2.4zM21.0 0h1.0v10h-1.0zM23.0 0h1.0v10h-1.0zM25.0 0h2.4v10h-2.4zM28.4 0h1.0v10h-1.0zM30.4 0h1.0v10h-1.0zM33.8 0h2.4v10h-2.4zM37.2 0h2.4v10h-2.4zM40.6 0h1.0v10h-1.0zM42.6 0h1.0v10h-1.0zM44.6 0h2.4v10h-2.4zM49.4 0h1.0v10h-1.0zM51.4 0h1.0v10h-1.0zM53.4 0h2.4v10h-2.4zM56.8 0h1.0v10h-1.0zM58.8 0h2.4v10h-2.4zM63.6 0h2.4v10h-2.4zM67.0 0h1.0v10h-1.0zM69.0 0h1.0v10h-1.0zM71.0 0h1.0v10h-1.0zM73.0 0h1.0v10h-1.0zM76.4 0h2.4v10h-2.4zM79.8 0h2.4v10h-2.4zM83.2 0h1.0v10h-1.0zM85.2 0h2.4v10h-2.4zM88.6 0h1.0v10h-1.0zM92.0 0h2.4v10h-2.4zM95.4 0h1.0v10h-1.0zM97.4 0h1.0v10h-1.0zM99.4 0h2.4v10h-2.4zM102.8 0h2.4v10h-2.4zM107.6 0h1.0v10h-1.0zM109.6 0h1.0v10h-1.0zM111.6 0h1.0v10h-1.0zM113.6 0h2.4v10h-2.4zM117.0 0h1.0v10h-1.0zM120.4 0h1.0v10h-1.0zM122.4 0h1.0v10h-1.0zM124.4 0h2.4v10h-2.4zM127.8 0h1.0v10h-1.0zM131.2 0h1.0v10h-1.0zM133.2 0h2.4v10h-2.4zM136.6 0h2.4v10h-2.4zM140.0 0h1.0v10h-1.0z"/></svg></div></div>
-<div class="i z"><small>MUSIC</small><div><b>Dreams</b><u>The Cranberries</u></div><div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="i z" id="mu" role="button" tabindex="0" aria-label="Dreams 재생, 멈춤"><small>MUSIC</small><div><b>Dreams</b><u>The Cranberries</u></div><div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
 <div class="f"><span class="s">낭만이란 이 빌어먹을 세상에서 오직...</span><div class="ru" aria-hidden="true"><svg viewBox="0 0 482 10" preserveAspectRatio="none"><path d="M1 10V0M11 4V0M21 4V0M31 4V0M41 4V0M51 4V0M61 7V0M71 4V0M81 4V0M91 4V0M101 4V0M111 4V0M121 10V0M131 4V0M141 4V0M151 4V0M161 4V0M171 4V0M181 7V0M191 4V0M201 4V0M211 4V0M221 4V0M231 4V0M241 10V0M251 4V0M261 4V0M271 4V0M281 4V0M291 4V0M301 7V0M311 4V0M321 4V0M331 4V0M341 4V0M351 4V0M361 10V0M371 4V0M381 4V0M391 4V0M401 4V0M411 4V0M421 7V0M431 4V0M441 4V0M451 4V0M461 4V0M471 4V0M481 10V0"/></svg><i id="ph"></i></div></div>
 <i class="hl"></i><i class="fo"></i></nav></main>
 <script>
@@ -141,6 +143,15 @@ A.forEach(a=>{
  a.addEventListener('pointerdown',e=>{if(e.button)return;last=performance.now();const same=a===cur;pick(a,1);if(!same)fix();clap()});
  a.addEventListener('click',()=>{if(performance.now()-last>900)clap();else if(due)sound();last=0});
 });
+/* 노래: 화면을 처음 누르면 나오고, MUSIC 칸으로 껐다 켠다 */
+const Z=document.getElementById('mu'),song='Yam5uK6e-bQ';let Y,ready=false,want=false,begun=false;
+function go(on){want=on;begun=true;if(ready)on?Y.playVideo():Y.pauseVideo()}
+const playing=()=>Z.classList.contains('play');
+Z.addEventListener('click',()=>go(!playing()));
+Z.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go(!playing())}});
+document.addEventListener('click',e=>{if(Z.contains(e.target)||(begun&&!(want&&!playing())))return;if(e.target.closest('a')&&matchMedia('(hover:none)').matches)return;go(true)});
+window.onYouTubeIframeAPIReady=()=>{Y=new YT.Player('yt',{width:200,height:200,videoId:song,playerVars:{controls:0,playsinline:1,loop:1,playlist:song,rel:0},events:{onReady(){ready=true;Y.setVolume(60);if(want)Y.playVideo()},onStateChange(e){if(e.data!==3)Z.classList.toggle('play',e.data===1)},onError(){want=false;Z.classList.remove('play')}}})};
+{const d=document.createElement('div');d.id='yt';document.body.append(d);const j=document.createElement('script');j.src='https://www.youtube.com/iframe_api';document.head.append(j)}
 m.addEventListener('animationend',e=>{if(e.animationName.startsWith('clap'))m.classList.remove('hit')});
 }
 </script></body></html>
