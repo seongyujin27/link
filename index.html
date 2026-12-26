@@ -75,6 +75,23 @@ small{font-size:calc(var(--m)*9.5)}strong{font-size:calc(var(--m)*26)}u{font-siz
 @media(min-aspect-ratio:1/1) and (max-height:480px){.top{height:calc(env(safe-area-inset-top) + var(--m)*122)}.g{grid-template-rows:calc(var(--m)*200) calc(var(--m)*190) calc(var(--m)*190) auto}}
 @keyframes clap2{0%{transform:rotate(-5deg);animation-timing-function:cubic-bezier(.7,0,1,.6)}13%,60%{transform:rotate(0);animation-timing-function:cubic-bezier(.3,.9,.5,1)}100%{transform:rotate(-5deg)}}
 @media(prefers-reduced-motion:reduce){.hit .u,.hit .g,.rec,.eq i,.fo.lock:before{animation:none}.eq i{transform:scaleY(.6)}.g>.hl,.g>.fo{transition:none}}
+/* PC: 화면 폭으로 늘리지 않고 슬레이트 비율 그대로 가운데 둔다 */
+@media(min-aspect-ratio:1/1) and (min-height:481px){
+:root{--m:max(.62px,min(calc(100vw/1160),calc(100vh/900)))}
+@supports(height:1dvh){:root{--m:max(.62px,min(calc(100vw/1160),calc(100dvh/900)))}}
+body{display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse 62% 78% at 50% 56%,#f0609f 0,#b02a68 38%,#4a1030 74%,#1c0912 100%)}
+/* 뒤: 슬레이트를 비추는 조명 두 줄기와 카메라 화면 틀. 탁 치면 조명이 번쩍한다 */
+body:before{content:'';position:fixed;inset:0;pointer-events:none;mix-blend-mode:screen;background:conic-gradient(from 104deg at -4% -14%,transparent 0,#ff4f9a40 5deg,#ff8cc0c8 17deg,#ff4f9a40 29deg,transparent 34deg),conic-gradient(from 222deg at 104% -14%,transparent 0,#ff4f9a40 5deg,#ff8cc0c8 17deg,#ff4f9a40 29deg,transparent 34deg);-webkit-mask:linear-gradient(#000,#0007 55%,transparent 92%);mask:linear-gradient(#000,#0007 55%,transparent 92%)}
+body:after{content:'';position:fixed;inset:calc(var(--m)*30);pointer-events:none;--c:#ffd0e5;--l:calc(var(--m)*54);--t:calc(var(--m)*2.5);background:linear-gradient(var(--c),var(--c)) 0 0/var(--l) var(--t),linear-gradient(var(--c),var(--c)) 0 0/var(--t) var(--l),linear-gradient(var(--c),var(--c)) 100% 0/var(--l) var(--t),linear-gradient(var(--c),var(--c)) 100% 0/var(--t) var(--l),linear-gradient(var(--c),var(--c)) 0 100%/var(--l) var(--t),linear-gradient(var(--c),var(--c)) 0 100%/var(--t) var(--l),linear-gradient(var(--c),var(--c)) 100% 100%/var(--l) var(--t),linear-gradient(var(--c),var(--c)) 100% 100%/var(--t) var(--l),linear-gradient(var(--c),var(--c)) 0 50%/calc(var(--m)*26) var(--t),linear-gradient(var(--c),var(--c)) 100% 50%/calc(var(--m)*26) var(--t);background-repeat:no-repeat}
+#m{position:relative;z-index:1;filter:drop-shadow(0 calc(var(--m)*14) calc(var(--m)*30) #12060bb0)}
+@media(prefers-reduced-motion:no-preference){body:has(.hit):before{animation:lit .7s .06s both}}@keyframes lit{0%{opacity:1;filter:brightness(1)}12%{filter:brightness(2.1)}100%{filter:brightness(1)}}
+#m{flex:none;width:calc(var(--m)*1080);height:calc(var(--m)*852);min-height:0}
+.top{height:calc(var(--m)*166);background:none;overflow:visible}.st{left:0;width:100%}.nut{left:calc(var(--m)*18)}
+.g{grid-template-rows:minmax(0,1fr) minmax(0,1fr) minmax(0,.98fr) minmax(0,.98fr) auto;
+grid-template-areas:"t t t t t t t t t t t t t t t t x x x x x x x x" "t t t t t t t t t t t t t t t t y y y y y y y y" "a a a a a a a b b b b b b b b b z z z z z z z z" "c c c c c c c c c d d d d d d d d e e e e e e e" "f f f f f f f f f f f f f f f f f f f f f f f f"}
+.t .t1{display:none}.t .t2{display:block}.t svg{inset:calc(var(--m)*20) calc(var(--m)*56) calc(var(--m)*18);width:calc(100% - var(--m)*112);height:calc(100% - var(--m)*38)}
+.big{font-size:1.55em}.x b{font-size:calc(var(--m)*50)}.y b{font-size:calc(var(--m)*40)}
+}
 </style></head><body>
 <main id="m"><div class="top" aria-hidden="true"><div class="st u"></div><div class="st d"></div><i class="nut"></i></div>
 <nav class="g" id="g">
