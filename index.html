@@ -92,14 +92,14 @@ body:after{content:'';position:fixed;inset:calc(var(--m)*30);pointer-events:none
 grid-template-areas:"t t t t t t t t t t t t t t t t x x x x x x x x" "t t t t t t t t t t t t t t t t y y y y y y y y" "a a a a a a a b b b b b b b b b z z z z z z z z" "c c c c c c c c c d d d d d d d d e e e e e e e" "f f f f f f f f f f f f f f f f f f f f f f f f"}
 .t .t1{display:none}.t .t2{display:block}.t svg{inset:calc(var(--m)*20) calc(var(--m)*56) calc(var(--m)*18);width:calc(100% - var(--m)*112);height:calc(100% - var(--m)*38)}
 .big{font-size:1.55em}.x b{font-size:calc(var(--m)*50)}.y b{font-size:calc(var(--m)*40)}small,u{font-size:calc(var(--m)*14.5)}
-/* 카메라 화면: 테두리 선, 왼쪽 위 재생 표시, 왼쪽 눈금, 오른쪽 소리 막대 */
+/* 카메라 화면: 테두리 선, 왼쪽 위 재생 표시, 양옆 눈금(오른쪽은 노래에 맞춰 하얗게 차오른다) */
 .hud{display:block;position:fixed;inset:calc(var(--m)*30);pointer-events:none;--c:#ffc4de;--g:calc(var(--m)*68);background:linear-gradient(var(--c),var(--c)) 50% 0/calc(100% - var(--g)*2) 1px,linear-gradient(var(--c),var(--c)) 50% 100%/calc(100% - var(--g)*2) 1px,linear-gradient(var(--c),var(--c)) 0 50%/1px calc(100% - var(--g)*2),linear-gradient(var(--c),var(--c)) 100% 50%/1px calc(100% - var(--g)*2);background-repeat:no-repeat;opacity:.8}
 .hud:before{content:'';position:fixed;inset:0;background:repeating-linear-gradient(#ffd0e512 0 1px,transparent 1px 4px)}
 .hud p{position:absolute;left:calc(var(--m)*30);top:calc(var(--m)*24);display:flex;align-items:center;gap:.7em;color:#fff;font-size:calc(var(--m)*16);line-height:1;letter-spacing:.08em;white-space:nowrap}
 .hud p i{width:.8em;height:.8em;border-radius:50%;background:#ff3346;box-shadow:0 0 calc(var(--m)*12) #ff3346;animation:rec 1s steps(1) infinite}
 .hud .on,body:has(.play) .hud .off{display:none}body:has(.play) .hud .on{display:inline}body:has(.play) .hud p i{animation:none}
 .hud .s{position:absolute;left:calc(var(--m)*7);top:calc(50% - var(--m)*113);width:calc(var(--m)*16);height:calc(var(--m)*226);background:repeating-linear-gradient(var(--c) 0 calc(var(--m)*1.5),transparent 0 calc(var(--m)*56)),repeating-linear-gradient(var(--c) 0 calc(var(--m)*1.5),transparent 0 calc(var(--m)*14)) 0 0/55% 100% no-repeat}
-.hud .lv{position:absolute;right:calc(var(--m)*12);top:calc(50% - var(--m)*113);width:calc(var(--m)*11);height:calc(var(--m)*226);--b:repeating-linear-gradient(0deg,#000 0 calc(var(--m)*12),transparent 0 calc(var(--m)*17));-webkit-mask:var(--b);mask:var(--b);background:#ffc4de4d}
+.hud .lv{position:absolute;right:calc(var(--m)*7);top:calc(50% - var(--m)*113);width:calc(var(--m)*16);height:calc(var(--m)*226);--b:repeating-linear-gradient(#000 0 calc(var(--m)*1.5),transparent 0 calc(var(--m)*56)),repeating-linear-gradient(#000 0 calc(var(--m)*1.5),transparent 0 calc(var(--m)*14)) 100% 0/55% 100% no-repeat;-webkit-mask:var(--b);mask:var(--b);background:var(--c)}
 .hud .lv i{position:absolute;inset:0;background:#fff;transform:scaleY(0);transform-origin:50% 100%}
 body:has(.play) .lv i{animation:lv 1.7s steps(13) infinite alternate}
 }
